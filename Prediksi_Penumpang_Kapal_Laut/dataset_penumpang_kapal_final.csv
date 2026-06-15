@@ -1,0 +1,157 @@
+bulan,nama_bulan,kabupaten_kota,jumlah_penduduk,kepadatan_penduduk_km2,frekuensi_pelayaran,wisatawan_nusantara,penumpang_datang,penumpang_berangkat,total_penumpang_laut,kategori_penumpang
+1,Januari,Banggai,381400,46,124,61301,671,658,1329,Sedang
+2,Februari,Banggai,381400,46,108,48246,378,381,759,Sedang
+3,Maret,Banggai,381400,46,129,49363,648,571,1219,Sedang
+4,April,Banggai,381400,46,125,73222,733,900,1633,Tinggi
+5,Mei,Banggai,381400,46,121,46684,353,328,681,Sedang
+6,Juni,Banggai,381400,46,127,54640,532,578,1111,Sedang
+7,Juli,Banggai,381400,46,151,52570,507,637,1144,Sedang
+8,Agustus,Banggai,381400,46,114,46245,327,329,656,Sedang
+9,September,Banggai,381400,46,123,46434,308,319,627,Sedang
+10,Oktober,Banggai,381400,46,120,47815,373,351,724,Sedang
+11,November,Banggai,381400,46,113,54720,384,309,692,Sedang
+12,Desember,Banggai,381400,46,128,65636,526,588,1114,Sedang
+1,Januari,Banggai Kepulauan,125700,53,124,21771,238,234,472,Rendah
+2,Februari,Banggai Kepulauan,125700,53,108,19406,152,153,305,Rendah
+3,Maret,Banggai Kepulauan,125700,53,129,15495,203,179,383,Rendah
+4,April,Banggai Kepulauan,125700,53,125,28192,282,347,629,Sedang
+5,Mei,Banggai Kepulauan,125700,53,121,17756,134,125,259,Rendah
+6,Juni,Banggai Kepulauan,125700,53,127,21090,205,223,429,Rendah
+7,Juli,Banggai Kepulauan,125700,53,151,18513,179,224,403,Rendah
+8,Agustus,Banggai Kepulauan,125700,53,114,17489,124,124,248,Rendah
+9,September,Banggai Kepulauan,125700,53,123,15191,101,104,205,Rendah
+10,Oktober,Banggai Kepulauan,125700,53,120,15915,124,117,241,Rendah
+11,November,Banggai Kepulauan,125700,53,113,17534,123,99,222,Rendah
+12,Desember,Banggai Kepulauan,125700,53,128,18460,148,165,313,Rendah
+1,Januari,Banggai Laut,74900,109,124,16601,182,178,360,Rendah
+2,Februari,Banggai Laut,74900,109,108,14956,117,118,235,Rendah
+3,Maret,Banggai Laut,74900,109,129,11805,155,136,291,Rendah
+4,April,Banggai Laut,74900,109,125,14988,150,184,334,Rendah
+5,Mei,Banggai Laut,74900,109,121,10658,81,75,155,Rendah
+6,Juni,Banggai Laut,74900,109,127,11590,113,123,236,Rendah
+7,Juli,Banggai Laut,74900,109,151,10111,98,122,220,Rendah
+8,Agustus,Banggai Laut,74900,109,114,9422,67,67,134,Rendah
+9,September,Banggai Laut,74900,109,123,10225,68,70,138,Rendah
+10,Oktober,Banggai Laut,74900,109,120,11746,92,86,178,Rendah
+11,November,Banggai Laut,74900,109,113,18103,127,102,229,Rendah
+12,Desember,Banggai Laut,74900,109,128,11505,92,103,195,Rendah
+1,Januari,Buol,154200,41,124,15554,170,167,337,Rendah
+2,Februari,Buol,154200,41,108,14133,111,112,222,Rendah
+3,Maret,Buol,154200,41,129,12399,163,143,306,Rendah
+4,April,Buol,154200,41,125,23426,235,288,523,Rendah
+5,Mei,Buol,154200,41,121,12548,95,88,183,Rendah
+6,Juni,Buol,154200,41,127,16462,160,174,335,Rendah
+7,Juli,Buol,154200,41,151,14527,140,176,316,Rendah
+8,Agustus,Buol,154200,41,114,30741,217,219,436,Rendah
+9,September,Buol,154200,41,123,14086,93,97,190,Rendah
+10,Oktober,Buol,154200,41,120,14301,112,105,217,Rendah
+11,November,Buol,154200,41,113,14532,102,82,184,Rendah
+12,Desember,Buol,154200,41,128,16979,136,152,288,Rendah
+1,Januari,Donggala,313600,61,124,103198,1130,1107,2236,Tinggi
+2,Februari,Donggala,313600,61,108,86670,679,685,1364,Sedang
+3,Maret,Donggala,313600,61,129,73096,959,845,1804,Tinggi
+4,April,Donggala,313600,61,125,134054,1343,1648,2991,Tinggi
+5,Mei,Donggala,313600,61,121,93184,704,655,1359,Sedang
+6,Juni,Donggala,313600,61,127,115526,1125,1223,2348,Tinggi
+7,Juli,Donggala,313600,61,151,89997,868,1090,1958,Tinggi
+8,Agustus,Donggala,313600,61,114,92603,655,659,1314,Sedang
+9,September,Donggala,313600,61,123,91704,609,630,1239,Sedang
+10,Oktober,Donggala,313600,61,120,94699,739,695,1434,Tinggi
+11,November,Donggala,313600,61,113,100267,703,566,1268,Sedang
+12,Desember,Donggala,313600,61,128,116307,932,1042,1974,Tinggi
+1,Januari,Kota Palu,397500,1115,124,290944,3185,3121,6305,Tinggi
+2,Februari,Kota Palu,397500,1115,108,258194,2022,2041,4063,Tinggi
+3,Maret,Kota Palu,397500,1115,129,251599,3302,2909,6211,Tinggi
+4,April,Kota Palu,397500,1115,125,293976,2945,3614,6558,Tinggi
+5,Mei,Kota Palu,397500,1115,121,303761,2296,2135,4431,Tinggi
+6,Juni,Kota Palu,397500,1115,127,305960,2981,3238,6219,Tinggi
+7,Juli,Kota Palu,397500,1115,151,303682,2930,3677,6607,Tinggi
+8,Agustus,Kota Palu,397500,1115,114,276747,1956,1970,3926,Tinggi
+9,September,Kota Palu,397500,1115,123,278654,1850,1915,3765,Tinggi
+10,Oktober,Kota Palu,397500,1115,120,300575,2344,2206,4551,Tinggi
+11,November,Kota Palu,397500,1115,113,306081,2146,1727,3872,Tinggi
+12,Desember,Kota Palu,397500,1115,128,356009,2854,3190,6044,Tinggi
+1,Januari,Morowali,176100,39,124,91890,1006,986,1991,Tinggi
+2,Februari,Morowali,176100,39,108,88178,691,697,1388,Tinggi
+3,Maret,Morowali,176100,39,129,109055,1431,1261,2692,Tinggi
+4,April,Morowali,176100,39,125,95522,957,1174,2131,Tinggi
+5,Mei,Morowali,176100,39,121,80301,607,564,1171,Sedang
+6,Juni,Morowali,176100,39,127,83223,811,881,1692,Tinggi
+7,Juli,Morowali,176100,39,151,86145,831,1043,1874,Tinggi
+8,Agustus,Morowali,176100,39,114,86223,609,614,1223,Sedang
+9,September,Morowali,176100,39,123,88472,587,608,1195,Sedang
+10,Oktober,Morowali,176100,39,120,92415,721,678,1399,Tinggi
+11,November,Morowali,176100,39,113,91370,640,515,1156,Sedang
+12,Desember,Morowali,176100,39,128,109037,874,977,1851,Tinggi
+1,Januari,Morowali Utara,129600,15,124,55254,605,593,1197,Sedang
+2,Februari,Morowali Utara,129600,15,108,45937,360,363,723,Sedang
+3,Maret,Morowali Utara,129600,15,129,51150,671,591,1263,Sedang
+4,April,Morowali Utara,129600,15,125,56284,564,692,1256,Sedang
+5,Mei,Morowali Utara,129600,15,121,49759,376,350,726,Sedang
+6,Juni,Morowali Utara,129600,15,127,55047,536,583,1119,Sedang
+7,Juli,Morowali Utara,129600,15,151,52776,509,639,1148,Sedang
+8,Agustus,Morowali Utara,129600,15,114,46957,332,334,666,Sedang
+9,September,Morowali Utara,129600,15,123,44765,297,308,605,Sedang
+10,Oktober,Morowali Utara,129600,15,120,44587,348,327,675,Sedang
+11,November,Morowali Utara,129600,15,113,46235,324,261,585,Rendah
+12,Desember,Morowali Utara,129600,15,128,55931,448,501,949,Sedang
+1,Januari,Parigi Moutong,464800,80,124,88046,964,944,1908,Tinggi
+2,Februari,Parigi Moutong,464800,80,108,80368,629,635,1265,Sedang
+3,Maret,Parigi Moutong,464800,80,129,79904,1049,924,1972,Tinggi
+4,April,Parigi Moutong,464800,80,125,118965,1192,1462,2654,Tinggi
+5,Mei,Parigi Moutong,464800,80,121,71184,538,500,1038,Sedang
+6,Juni,Parigi Moutong,464800,80,127,108449,1057,1148,2204,Tinggi
+7,Juli,Parigi Moutong,464800,80,151,82448,796,998,1794,Tinggi
+8,Agustus,Parigi Moutong,464800,80,114,83418,590,594,1183,Sedang
+9,September,Parigi Moutong,464800,80,123,74980,498,515,1013,Sedang
+10,Oktober,Parigi Moutong,464800,80,120,80451,628,591,1218,Sedang
+11,November,Parigi Moutong,464800,80,113,86335,605,487,1092,Sedang
+12,Desember,Parigi Moutong,464800,80,128,101486,814,909,1723,Tinggi
+1,Januari,Poso,256400,34,124,98487,1078,1056,2134,Tinggi
+2,Februari,Poso,256400,34,108,69251,542,547,1090,Sedang
+3,Maret,Poso,256400,34,129,68799,903,795,1698,Tinggi
+4,April,Poso,256400,34,125,94105,943,1157,2099,Tinggi
+5,Mei,Poso,256400,34,121,74591,564,524,1088,Sedang
+6,Juni,Poso,256400,34,127,88661,864,938,1802,Tinggi
+7,Juli,Poso,256400,34,151,78844,761,955,1715,Tinggi
+8,Agustus,Poso,256400,34,114,81796,578,582,1160,Sedang
+9,September,Poso,256400,34,123,76010,505,522,1027,Sedang
+10,Oktober,Poso,256400,34,120,77224,602,567,1169,Sedang
+11,November,Poso,256400,34,113,72371,507,408,916,Sedang
+12,Desember,Poso,256400,34,128,88976,713,797,1510,Tinggi
+1,Januari,Sigi,273200,52,124,102865,1126,1103,2229,Tinggi
+2,Februari,Sigi,273200,52,108,95880,751,758,1509,Tinggi
+3,Maret,Sigi,273200,52,129,89741,1178,1038,2215,Tinggi
+4,April,Sigi,273200,52,125,119836,1200,1473,2673,Tinggi
+5,Mei,Sigi,273200,52,121,102821,777,723,1500,Tinggi
+6,Juni,Sigi,273200,52,127,113177,1103,1198,2300,Tinggi
+7,Juli,Sigi,273200,52,151,104679,1010,1267,2277,Tinggi
+8,Agustus,Sigi,273200,52,114,96169,680,684,1364,Sedang
+9,September,Sigi,273200,52,123,102025,677,701,1378,Tinggi
+10,Oktober,Sigi,273200,52,120,106588,831,782,1614,Tinggi
+11,November,Sigi,273200,52,113,108333,759,611,1371,Tinggi
+12,Desember,Sigi,273200,52,128,127960,1026,1146,2172,Tinggi
+1,Januari,Tojo Una-Una,172600,31,124,30154,330,323,653,Sedang
+2,Februari,Tojo Una-Una,172600,31,108,25670,201,203,404,Rendah
+3,Maret,Tojo Una-Una,172600,31,129,22614,297,261,558,Rendah
+4,April,Tojo Una-Una,172600,31,125,43639,437,536,974,Sedang
+5,Mei,Tojo Una-Una,172600,31,121,25196,190,177,367,Rendah
+6,Juni,Tojo Una-Una,172600,31,127,34895,340,369,709,Sedang
+7,Juli,Tojo Una-Una,172600,31,151,26982,260,327,587,Rendah
+8,Agustus,Tojo Una-Una,172600,31,114,24618,174,175,349,Rendah
+9,September,Tojo Una-Una,172600,31,123,26216,174,180,354,Rendah
+10,Oktober,Tojo Una-Una,172600,31,120,27610,215,203,418,Rendah
+11,November,Tojo Una-Una,172600,31,113,28536,200,161,361,Rendah
+12,Desember,Tojo Una-Una,172600,31,128,34287,275,307,582,Rendah
+1,Januari,Tolitoli,236000,64,124,28698,314,308,622,Sedang
+2,Februari,Tolitoli,236000,64,108,28214,221,223,444,Rendah
+3,Maret,Tolitoli,236000,64,129,24745,325,286,611,Sedang
+4,April,Tolitoli,236000,64,125,51706,518,636,1153,Sedang
+5,Mei,Tolitoli,236000,64,121,25820,195,181,377,Rendah
+6,Juni,Tolitoli,236000,64,127,33041,322,350,672,Sedang
+7,Juli,Tolitoli,236000,64,151,30341,293,367,660,Sedang
+8,Agustus,Tolitoli,236000,64,114,33722,238,240,478,Rendah
+9,September,Tolitoli,236000,64,123,26431,175,182,357,Rendah
+10,Oktober,Tolitoli,236000,64,120,28123,219,206,426,Rendah
+11,November,Tolitoli,236000,64,113,28082,197,158,355,Rendah
+12,Desember,Tolitoli,236000,64,128,35284,283,316,599,Rendah
